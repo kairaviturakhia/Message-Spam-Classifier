@@ -1,0 +1,9 @@
+nltk
+flask
+numpy
+pandas
+seaborn
+matplotlib
+wordcloud
+gunicorn
+scikit-learn
